@@ -1,0 +1,6 @@
+[theme]
+base = "light"
+primaryColor = "#5B8DBF"             # slider and selected filters: soft blue
+backgroundColor = "#FAFBFD"          # page: off-white
+secondaryBackgroundColor = "#EAF1F8" # sidebar and boxes: pale blue
+textColor = "#3F5168"                # soft slate blue, easy to read
